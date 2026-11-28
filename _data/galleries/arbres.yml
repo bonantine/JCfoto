@@ -2,48 +2,132 @@
 # `sizes` MUST stay in ascending order: the lightbox opens `sizes | last`.
 picture_path: arbres
 preview:
-  filename: 20012022-_DSC6235
+  filename: sans-titre-0954
   sizes:
-  - 20012022-_DSC6235-922x1000.jpg
-  thumbnail: 20012022-_DSC6235-thumbnail.jpg
+  - sans-titre-0954-667x1000.jpg
+  thumbnail: sans-titre-0954-thumbnail.jpg
 pictures:
-- filename: 20012022-_DSC6235
+- filename: sans-titre-0954
   sizes:
-  - 20012022-_DSC6235-922x1000.jpg
-  thumbnail: 20012022-_DSC6235-thumbnail.jpg
-- filename: DSC0954
+  - sans-titre-0954-667x1000.jpg
+  thumbnail: sans-titre-0954-thumbnail.jpg
+- filename: sans-titre-2-2
   sizes:
-  - DSC0954-668x1000.jpg
-  thumbnail: DSC0954-thumbnail.jpg
-- filename: DSC1317-3
+  - sans-titre-2-2-732x1000.jpg
+  thumbnail: sans-titre-2-2-thumbnail.jpg
+- filename: sans-titre-2-3
   sizes:
-  - DSC1317-3-1000x668.jpg
-  thumbnail: DSC1317-3-thumbnail.jpg
-- filename: DSC3520
+  - sans-titre-2-3-1000x667.jpg
+  - sans-titre-2-3-1600x1068.jpg
+  thumbnail: sans-titre-2-3-thumbnail.jpg
+- filename: sans-titre-2-4
   sizes:
-  - DSC3520-1000x668.jpg
-  thumbnail: DSC3520-thumbnail.jpg
-- filename: DSC3534
+  - sans-titre-2-4-1000x667.jpg
+  - sans-titre-2-4-1600x1068.jpg
+  thumbnail: sans-titre-2-4-thumbnail.jpg
+- filename: sans-titre-2-5
   sizes:
-  - DSC3534-1000x668.jpg
-  thumbnail: DSC3534-thumbnail.jpg
-- filename: DSC3542-2
+  - sans-titre-2-5-1000x667.jpg
+  - sans-titre-2-5-1600x1068.jpg
+  thumbnail: sans-titre-2-5-thumbnail.jpg
+- filename: sans-titre-2-6
   sizes:
-  - DSC3542-2-1000x668.jpg
-  thumbnail: DSC3542-2-thumbnail.jpg
-- filename: DSC3814
+  - sans-titre-2-6-1000x1000.jpg
+  thumbnail: sans-titre-2-6-thumbnail.jpg
+- filename: sans-titre-2
   sizes:
-  - DSC3814-1000x668.jpg
-  thumbnail: DSC3814-thumbnail.jpg
-- filename: DSC3823
+  - sans-titre-2-1000x667.jpg
+  - sans-titre-2-1600x1068.jpg
+  thumbnail: sans-titre-2-thumbnail.jpg
+- filename: sans-titre-3-2
   sizes:
-  - DSC3823-1000x668.jpg
-  thumbnail: DSC3823-thumbnail.jpg
-- filename: DSC3836
+  - sans-titre-3-2-1000x667.jpg
+  - sans-titre-3-2-1600x1068.jpg
+  thumbnail: sans-titre-3-2-thumbnail.jpg
+- filename: sans-titre-3
   sizes:
-  - DSC3836-1000x668.jpg
-  thumbnail: DSC3836-thumbnail.jpg
-- filename: DSC3863
+  - sans-titre-3-1000x667.jpg
+  - sans-titre-3-1600x1068.jpg
+  thumbnail: sans-titre-3-thumbnail.jpg
+- filename: sans-titre-3461
   sizes:
-  - DSC3863-1000x668.jpg
-  thumbnail: DSC3863-thumbnail.jpg
+  - sans-titre-3461-1000x667.jpg
+  - sans-titre-3461-1600x1068.jpg
+  thumbnail: sans-titre-3461-thumbnail.jpg
+- filename: sans-titre-3534
+  sizes:
+  - sans-titre-3534-1000x703.jpg
+  thumbnail: sans-titre-3534-thumbnail.jpg
+- filename: sans-titre-3703
+  sizes:
+  - sans-titre-3703-816x1000.jpg
+  thumbnail: sans-titre-3703-thumbnail.jpg
+- filename: sans-titre-3830
+  sizes:
+  - sans-titre-3830-1000x667.jpg
+  - sans-titre-3830-1600x1068.jpg
+  thumbnail: sans-titre-3830-thumbnail.jpg
+- filename: sans-titre-3836
+  sizes:
+  - sans-titre-3836-1000x667.jpg
+  - sans-titre-3836-1600x1068.jpg
+  thumbnail: sans-titre-3836-thumbnail.jpg
+- filename: sans-titre-3861
+  sizes:
+  - sans-titre-3861-1000x667.jpg
+  - sans-titre-3861-1600x1068.jpg
+  thumbnail: sans-titre-3861-thumbnail.jpg
+- filename: sans-titre-3862
+  sizes:
+  - sans-titre-3862-1000x667.jpg
+  - sans-titre-3862-1600x1068.jpg
+  thumbnail: sans-titre-3862-thumbnail.jpg
+- filename: sans-titre-3863
+  sizes:
+  - sans-titre-3863-1000x667.jpg
+  - sans-titre-3863-1600x1068.jpg
+  thumbnail: sans-titre-3863-thumbnail.jpg
+- filename: sans-titre-4
+  sizes:
+  - sans-titre-4-1000x667.jpg
+  - sans-titre-4-1600x1068.jpg
+  thumbnail: sans-titre-4-thumbnail.jpg
+- filename: sans-titre-4091
+  sizes:
+  - sans-titre-4091-1000x667.jpg
+  - sans-titre-4091-1600x1068.jpg
+  thumbnail: sans-titre-4091-thumbnail.jpg
+- filename: sans-titre-4092
+  sizes:
+  - sans-titre-4092-1000x667.jpg
+  - sans-titre-4092-1600x1068.jpg
+  thumbnail: sans-titre-4092-thumbnail.jpg
+- filename: sans-titre-4097
+  sizes:
+  - sans-titre-4097-1000x667.jpg
+  - sans-titre-4097-1600x1068.jpg
+  thumbnail: sans-titre-4097-thumbnail.jpg
+- filename: sans-titre-4104
+  sizes:
+  - sans-titre-4104-1000x667.jpg
+  - sans-titre-4104-1600x1068.jpg
+  thumbnail: sans-titre-4104-thumbnail.jpg
+- filename: sans-titre-4127
+  sizes:
+  - sans-titre-4127-667x1000.jpg
+  thumbnail: sans-titre-4127-thumbnail.jpg
+- filename: sans-titre-6212
+  sizes:
+  - sans-titre-6212-1000x667.jpg
+  - sans-titre-6212-1600x1068.jpg
+  thumbnail: sans-titre-6212-thumbnail.jpg
+- filename: sans-titre-7214
+  sizes:
+  - sans-titre-7214-1000x667.jpg
+  - sans-titre-7214-1600x1068.jpg
+  thumbnail: sans-titre-7214-thumbnail.jpg
+- filename: sans-titre-8150
+  sizes:
+  - sans-titre-8150-1000x667.jpg
+  - sans-titre-8150-1600x1068.jpg
+  thumbnail: sans-titre-8150-thumbnail.jpg
