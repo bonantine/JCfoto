@@ -2,14 +2,23 @@
 # Order = display order (two cards per row). Change folder names or
 # their order at the source and re-run the script.
 -
-  title: Camargue
-  directory: camargue
-  picture_path: camargue
+  title: Camargue I
+  directory: camargue-i
+  picture_path: camargue-i
   preview:
-    filename: DSC1728
+    filename: sans-titre-3
     sizes:
-    - DSC1728-1000x668.jpg
-    thumbnail: DSC1728-thumbnail.jpg
+    - sans-titre-3-1000x667.jpg
+    thumbnail: sans-titre-3-thumbnail.jpg
+-
+  title: Camargue II
+  directory: camargue-ii
+  picture_path: camargue-ii
+  preview:
+    filename: sans-titre-10
+    sizes:
+    - sans-titre-10-1000x667.jpg
+    thumbnail: sans-titre-10-thumbnail.jpg
 -
   title: Arbres
   directory: arbres
